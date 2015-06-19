@@ -3,3 +3,5 @@ This class was created for help decorate EditText with specify mask. For example
 
 `    EditText editText = (EditText)findViewById(R.id.editText);   `
 `    new MaskedTextWatcher(editText, "+*(***)***-**-**");    `
+
+![ExampleGif](http://s9.postimg.org/8ni3p0427/output_z_Qtujo.gif).
