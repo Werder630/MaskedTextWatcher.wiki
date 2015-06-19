@@ -4,6 +4,6 @@ This class was created for help decorate EditText with specify mask. For example
 `    EditText editText = (EditText)findViewById(R.id.editText);   `
 `    new MaskedTextWatcher(editText, "+*(***)***-**-**");    `
 
-You will get:
+After every inserting the symbol in EditText it will add decorative symbols itself:
 
 ![ExampleGif](http://s9.postimg.org/8ni3p0427/output_z_Qtujo.gif).
